@@ -478,8 +478,6 @@ Example from the starter setup:
 
 ## Suggested Demo Flow
 
-For presenting the project:
-
 1. Register a normal user account
 2. Log in as admin and create exercises
 3. Create a workout plan and add exercises to it
@@ -490,10 +488,9 @@ For presenting the project:
    - recent workouts
    - summary statistics
    - weekly activity chart loaded from the JSON API
-8. Show the admin panel user overview
+8. View the admin panel user overview
 
-## Notes
-
-- This repository includes a clean separation between controller, service, and repository responsibilities.
-- The README intentionally references the most relevant files so the rubric items can be verified quickly.
-- A public deployment URL should be added separately if required for final submission.
+## Author
+Name: Terkuma Uker 
+Student Number: 714168
+Inholland University of Applied Sciences 
